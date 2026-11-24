@@ -1,0 +1,11 @@
+{
+  "dataset_sizes": [100000, 1000000, 10000000],
+  "client_threads": [1, 10, 50, 100, 500],
+  "workloads": ["read_heavy", "mixed", "write_heavy"],
+  "repetitions": 1,
+  "operation_count": 100000,
+  "load_threads": 10,
+  "field_count": 10,
+  "field_length": 100,
+  "request_distribution": "zipfian"
+}
